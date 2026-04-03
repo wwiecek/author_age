@@ -1,5 +1,7 @@
 # author_age
 
+_WW: This repo was entirely written for me by Codex, with many iterations, but surely also with many mistakes. Corrections and contributions welcome._
+
 Working repo behind the blog post
 ["What major works of literature were written after age of 85? 75? 65?!"](https://statmodeling.stat.columbia.edu/2026/03/25/what-major-works-of-literature-were-written-after-age-of-85-75-65/).
 
