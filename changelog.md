@@ -1,6 +1,12 @@
 # Changelog
 
 ## 2026-04-03
+- Rewrote the top-level `README.md` around the actual blog-post question and
+  workflow, cutting redundant onboarding detail and clarifying that the repo is
+  a working record built from a decade-balanced seed panel plus manual
+  curation.
+- Tightened `output/README.md` so the main output families map more clearly to
+  the project's raw, subjective-major-work, and decade-balanced subsets.
 - Cleaned the repo for its first real commit by expanding `.gitignore` for
   common local-state files and removing unneeded local junk before staging.
 - Reworked `README.md` into a more usable onboarding document with a clearer
