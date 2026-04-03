@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.cache/
+.codex
+scripts/__pycache__/
+*.py[cod]
+.DS_Store

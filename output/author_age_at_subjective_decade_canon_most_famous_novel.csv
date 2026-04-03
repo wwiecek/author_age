@@ -1,0 +1,142 @@
+author_name,work_title,publication_year,birth_year,author_age_at_publication
+Johann Wolfgang von Goethe,The Sorrows of Young Werther,1774,1749,25
+Frances Burney,Evelina,1778,1752,26
+William Beckford,Vathek,1786,1760,26
+Marquis de Sade,Justine,1791,1740,51
+Ann Radcliffe,The Mysteries of Udolpho,1794,1764,30
+William Godwin,Caleb Williams,1794,1756,38
+Matthew Lewis,The Monk,1796,1775,21
+Charles Brockden Brown,Wieland,1798,1771,27
+Maria Edgeworth,Castle Rackrent,1800,1768,32
+Francois-Rene de Chateaubriand,Rene,1802,1768,34
+Ugo Foscolo,The Last Letters of Jacopo Ortis,1802,1778,24
+Senancour,Obermann,1804,1770,34
+Lady Morgan,The Wild Irish Girl,1806,1776,30
+Madame de Stael,Corinne,1807,1766,41
+Heinrich von Kleist,Michael Kohlhaas,1810,1777,33
+Jane Austen,Pride and Prejudice,1813,1775,38
+E. T. A. Hoffmann,The Devil's Elixirs,1815,1776,39
+Mary Shelley,Frankenstein,1818,1797,21
+Walter Scott,Ivanhoe,1819,1771,48
+Charles Maturin,Melmoth the Wanderer,1820,1782,38
+John Galt,Annals of the Parish,1821,1779,42
+James Hogg,The Private Memoirs and Confessions of a Justified Sinner,1824,1770,54
+James Fenimore Cooper,The Last of the Mohicans,1826,1789,37
+Alessandro Manzoni,The Betrothed,1827,1785,42
+Stendhal,The Red and the Black,1830,1783,47
+George Sand,Indiana,1832,1804,28
+Alexander Pushkin,Eugene Onegin,1833,1799,34
+Honore de Balzac,Père Goriot,1835,1799,36
+Edgar Allan Poe,The Narrative of Arthur Gordon Pym of Nantucket,1838,1809,29
+Mikhail Lermontov,A Hero of Our Time,1840,1814,26
+Nikolai Gogol,Dead Souls,1842,1809,33
+Alexandre Dumas,The Count of Monte Cristo,1844,1802,42
+Prosper Merimee,Carmen,1845,1803,42
+Charlotte Bronte,Jane Eyre,1847,1816,31
+Emily Bronte,Wuthering Heights,1847,1818,29
+William Makepeace Thackeray,Vanity Fair,1848,1811,37
+Nathaniel Hawthorne,The Scarlet Letter,1850,1804,46
+Herman Melville,Moby-Dick,1851,1819,32
+Harriet Beecher Stowe,Uncle Tom's Cabin,1852,1811,41
+Elizabeth Gaskell,North and South,1855,1810,45
+Gustave Flaubert,Madame Bovary,1857,1821,36
+Ivan Goncharov,Oblomov,1859,1812,47
+Charles Dickens,Great Expectations,1861,1812,49
+Ivan Turgenev,Fathers and Sons,1862,1818,44
+Victor Hugo,Les Misérables,1862,1802,60
+Lewis Carroll,Alice's Adventures in Wonderland,1865,1832,33
+Fyodor Dostoevsky,Crime and Punishment,1866,1821,45
+Louisa May Alcott,Little Women,1868,1832,36
+Wilkie Collins,The Moonstone,1868,1824,44
+Leo Tolstoy,War and Peace,1869,1828,41
+Jules Verne,Twenty Thousand Leagues Under the Seas,1870,1828,42
+George Eliot,Middlemarch,1871,1819,52
+Anthony Trollope,The Way We Live Now,1875,1815,60
+George Meredith,The Egoist,1879,1828,51
+Henry James,The Portrait of a Lady,1881,1843,38
+Robert Louis Stevenson,Treasure Island,1883,1850,33
+Joris-Karl Huysmans,Against Nature,1884,1848,36
+Mark Twain,Adventures of Huckleberry Finn,1884,1835,49
+Emile Zola,Germinal,1885,1840,45
+Oscar Wilde,The Picture of Dorian Gray,1890,1854,36
+Thomas Hardy,Tess of the d'Urbervilles,1891,1840,51
+Henryk Sienkiewicz,Quo Vadis,1896,1846,50
+Bram Stoker,Dracula,1897,1847,50
+H. G. Wells,The War of the Worlds,1898,1866,32
+Kate Chopin,The Awakening,1899,1850,49
+Rudyard Kipling,Kim,1901,1865,36
+Arthur Conan Doyle,The Hound of the Baskervilles,1902,1859,43
+Jack London,The Call of the Wild,1903,1876,27
+Edith Nesbit,The Railway Children,1906,1858,48
+Maxim Gorky,Mother,1906,1868,38
+Rabindranath Tagore,Gora,1910,1861,49
+D. H. Lawrence,Sons and Lovers,1913,1885,28
+Marcel Proust,Swann's Way,1913,1871,42
+W. Somerset Maugham,Of Human Bondage,1915,1874,41
+Edith Wharton,The Age of Innocence,1920,1862,58
+James Joyce,Ulysses,1922,1882,40
+E. M. Forster,A Passage to India,1924,1879,45
+Thomas Mann,The Magic Mountain,1924,1875,49
+F. Scott Fitzgerald,The Great Gatsby,1925,1896,29
+Franz Kafka,The Trial,1925,1883,42
+Virginia Woolf,Mrs Dalloway,1925,1882,43
+Hermann Hesse,Steppenwolf,1927,1877,50
+William Faulkner,The Sound and the Fury,1929,1897,32
+Robert Musil,The Man Without Qualities,1930,1880,50
+Aldous Huxley,Brave New World,1932,1894,38
+Louis-Ferdinand Celine,Journey to the End of the Night,1932,1894,38
+Jean-Paul Sartre,Nausea,1938,1905,33
+John Steinbeck,The Grapes of Wrath,1939,1902,37
+Carson McCullers,The Heart Is a Lonely Hunter,1940,1917,23
+Albert Camus,The Stranger,1942,1913,29
+Alejo Carpentier,The Kingdom of this World,1949,1904,45
+George Orwell,Nineteen Eighty-Four,1949,1903,46
+Samuel Beckett,Molloy,1951,1906,45
+Ernest Hemingway,The Old Man and the Sea,1952,1899,53
+Flannery O'Connor,Wise Blood,1952,1925,27
+Ralph Ellison,Invisible Man,1952,1914,38
+Graham Greene,The Quiet American,1955,1904,51
+Juan Rulfo,Pedro Páramo,1955,1917,38
+Patricia Highsmith,The Talented Mr. Ripley,1955,1921,34
+Vladimir Nabokov,Lolita,1955,1899,56
+Boris Pasternak,Doctor Zhivago,1957,1890,67
+Chinua Achebe,Things Fall Apart,1958,1930,28
+John Updike,"Rabbit, Run",1960,1932,28
+Doris Lessing,The Golden Notebook,1962,1919,43
+Kobo Abe,The Woman in the Dunes,1962,1924,38
+Julio Cortazar,Hopscotch,1963,1914,49
+Kenzaburo Oe,A Personal Matter,1964,1935,29
+Gabriel Garcia Marquez,One Hundred Years of Solitude,1967,1927,40
+Amos Oz,My Michael,1968,1939,29
+Mario Vargas Llosa,Conversation in the Cathedral,1969,1936,33
+Philip Roth,Portnoy's Complaint,1969,1933,36
+Thomas Pynchon,Gravity's Rainbow,1973,1937,36
+Iris Murdoch,"The Sea, the Sea",1978,1919,59
+Italo Calvino,If on a Winter's Night a Traveler,1979,1923,56
+Nadine Gordimer,Burger's Daughter,1979,1923,56
+Umberto Eco,The Name of the Rose,1980,1932,48
+Salman Rushdie,Midnight's Children,1981,1947,34
+Julian Barnes,Flaubert's Parrot,1984,1946,38
+Martin Amis,Money,1984,1949,35
+Milan Kundera,The Unbearable Lightness of Being,1984,1929,55
+Cormac McCarthy,Blood Meridian,1985,1933,52
+Don DeLillo,White Noise,1985,1936,49
+Margaret Atwood,The Handmaid's Tale,1985,1939,46
+Haruki Murakami,Norwegian Wood,1987,1949,38
+Toni Morrison,Beloved,1987,1931,56
+Kazuo Ishiguro,The Remains of the Day,1989,1954,35
+Jose Saramago,Blindness,1995,1922,73
+David Foster Wallace,Infinite Jest,1996,1962,34
+Orhan Pamuk,My Name Is Red,1998,1952,46
+Roberto Bolano,The Savage Detectives,1998,1953,45
+J. M. Coetzee,Disgrace,1999,1940,59
+Zadie Smith,White Teeth,2000,1975,25
+Ian McEwan,Atonement,2001,1948,53
+David Mitchell,Cloud Atlas,2004,1969,35
+Marilynne Robinson,Gilead,2004,1943,61
+Chimamanda Ngozi Adichie,Half of a Yellow Sun,2006,1977,29
+Olga Tokarczuk,Flights,2007,1962,45
+Colm Toibin,Brooklyn,2009,1955,54
+Hilary Mantel,Wolf Hall,2009,1952,57
+Elena Ferrante,My Brilliant Friend,2011,1943,68
+Jon Fosse,Septology,2019,1959,60
